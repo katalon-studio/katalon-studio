@@ -10,7 +10,7 @@ Expand each section to view its details.
 * Android: 6.x onwards (official releases).
 * You can only test an **iOS** application using **macOS**. 
 
-2. Install Appium, follow [these steps](http://appium.io/docs/en/about-appium/getting-started/#installing-appium).
+2. Install Appium, follow [these steps](https://appium.io/docs/en/latest/quickstart/).
 
 * Make sure you install Node.js into a location where you have full **Read** and **Write** permissions.
 
